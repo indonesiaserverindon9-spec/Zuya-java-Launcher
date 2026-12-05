@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.zuya.javalauncher"
+    namespace = "com.zuya.launcher"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.zuya.javalauncher"
+        applicationId = "com.zuya.launcher"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
